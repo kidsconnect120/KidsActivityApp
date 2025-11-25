@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "KidsActivityApp",
-    "slug": "KidsActivityApp",
+    "name": "KidsConnect",
+    "slug": "kids-connect",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "kidsactivityapp",
+    "scheme": "kidsconnect",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.kidsconnect"
     },
     "web": {
       "output": "static",
@@ -43,6 +44,9 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
   }
 }

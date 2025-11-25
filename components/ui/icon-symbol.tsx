@@ -18,6 +18,12 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'star.fill': 'star',
+  'person.2.fill': 'people',
+  'person.fill': 'person',
+  'gamecontroller.fill': 'sports-esports',
+  'calendar.badge.plus': 'event-available',
+  'message.fill': 'message',
 } as IconMapping;
 
 /**

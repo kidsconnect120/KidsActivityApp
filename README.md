@@ -1,50 +1,46 @@
-# Welcome to your Expo app 👋
+# KidsConnect - Kids Activity Platform
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Overview
+KidsConnect is a mobile application designed to help busy parents connect with other families to organize and participate in fun activities, playdates, and field trips for their children.
 
-## Get started
+## Features
+- Browse and search for kid-friendly activities in your area
+- Create and organize your own activities
+- Connect with other parents in your community
+- Schedule playdates and field trips
+- Filter activities by age group, type, and date
 
-1. Install dependencies
+## Tech Stack
+- React Native with Expo
+- TypeScript
+- File-based routing with Expo Router
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+## Project Structure
+```
+app/                  # App screens and routing
+  (tabs)/             # Tab navigation screens
+components/           # Reusable UI components
+constants/            # Application constants
+models/               # Data models
+services/             # Business logic and data services
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Getting Started
+1. Install dependencies: `npm install`
+2. Start the development server: `npm start`
+3. Run on iOS: `npm run ios`
+4. Run on Android: `npm run android`
+5. Run on Web: `npm run web`
 
-## Learn more
+## Available Scripts
+- `npm start` - Start the development server
+- `npm run ios` - Run on iOS simulator
+- `npm run android` - Run on Android emulator
+- `npm run web` - Run on web browser
+- `npm run lint` - Run ESLint
 
-To learn more about developing your project with Expo, look at the following resources:
+## Contributing
+This project is still in early development. Contributions are welcome!
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## License
+MIT
