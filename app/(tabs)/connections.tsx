@@ -23,15 +23,15 @@ export default function ConnectionsScreen() {
       <ThemedView style={styles.sectionContainer}>
         <ThemedText type="subtitle">Recent Connections</ThemedText>
         <ThemedView style={styles.connectionCard}>
-          <ThemedText type="defaultSemiBold">Michael Chen</ThemedText>
-          <ThemedText>Connected 3 days ago</ThemedText>
-          <ThemedText>2 children • Lives nearby</ThemedText>
+          <ThemedText style={{color:'black'}} type="defaultSemiBold">Michael Chen</ThemedText>
+          <ThemedText style={{color:'black'}}>Connected 3 days ago</ThemedText>
+          <ThemedText style={{color:'black'}}>2 children • Lives nearby</ThemedText>
         </ThemedView>
         
         <ThemedView style={styles.connectionCard}>
-          <ThemedText type="defaultSemiBold">Jennifer Williams</ThemedText>
-          <ThemedText>Connected 1 week ago</ThemedText>
-          <ThemedText>1 child • Same school district</ThemedText>
+          <ThemedText style={{color:'black'}} type="defaultSemiBold">Jennifer Williams</ThemedText>
+          <ThemedText style={{color:'black'}}>Connected 1 week ago</ThemedText>
+          <ThemedText style={{color:'black'}}>1 child • Same school district</ThemedText>
         </ThemedView>
       </ThemedView>
       

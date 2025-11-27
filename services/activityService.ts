@@ -39,7 +39,7 @@ let activities: Activity[] = [
     minAge: 3,
     maxAge: 8,
     cost: 0,
-    imageUrl: 'https://images.unsplash.com/photo-1543629204-9d558b9749d1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80',
+    imageUrl: 'https://picsum.photos/seed/park/600/400',
     includesOrphans: true,
     orphanSpots: 2,
     orphanSpotsReserved: 0,
@@ -61,7 +61,7 @@ let activities: Activity[] = [
     minAge: 4,
     maxAge: 10,
     cost: 1500, // $15.00
-    imageUrl: 'https://images.unsplash.com/photo-1543629204-9d558b9749d1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80',
+    imageUrl: 'https://picsum.photos/seed/zoo/600/400',
     includesOrphans: true,
     orphanSpots: 3,
     orphanSpotsReserved: 0,

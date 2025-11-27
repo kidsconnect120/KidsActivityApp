@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { StyleSheet, ScrollView, Image, Alert } from 'react-native';
+import { StyleSheet, ScrollView, Alert } from 'react-native';
+import { Image } from 'expo-image';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { useRouter, useLocalSearchParams } from 'expo-router';
@@ -57,6 +58,10 @@ export default function ActivityDetailScreen() {
     }
   };
 
+  const handleImageError = (error: any) => {
+    console.log('Image loading error in activity detail:', activity?.imageUrl, error);
+  };
+
   if (loading) {
     return (
       <ThemedView style={styles.container}>
@@ -79,7 +84,7 @@ export default function ActivityDetailScreen() {
         <Image 
           source={{ uri: activity.imageUrl }} 
           style={styles.headerImage}
-          resizeMode="cover"
+          contentFit="cover"
         />
       ) : (
         <ThemedView style={styles.placeholderImage}>
@@ -98,8 +103,8 @@ export default function ActivityDetailScreen() {
         {/* Orphan inclusion information */}
         {activity.includesOrphans && (
           <ThemedView style={[styles.infoContainer, styles.orphanHighlight]}>
-            <ThemedText type="subtitle">Inclusive Activity ♡</ThemedText>
-            <ThemedText>
+            <ThemedText style={{color:'black'}} type="subtitle">Inclusive Activity ♡</ThemedText>
+            <ThemedText style={{color:'black'}}>
               This activity includes orphans in our community. We have reserved {activity.orphanSpots} spots specifically for orphans, 
               of which {activity.orphanSpotsReserved} have been reserved so far.
             </ThemedText>

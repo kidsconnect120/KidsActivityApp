@@ -1,5 +1,6 @@
 import React from 'react';
-import { StyleSheet, TouchableOpacity, Image } from 'react-native';
+import { StyleSheet, TouchableOpacity } from 'react-native';
+import { Image } from 'expo-image';
 import { ThemedText } from './themed-text';
 import { ThemedView } from './themed-view';
 
@@ -28,6 +29,10 @@ export default function ActivityCard({
   orphanSpotsReserved,
   onPress 
 }: ActivityCardProps) {
+  const handleImageError = (error: any) => {
+    console.log('Image loading error for URL:', imageUrl, error);
+  };
+
   return (
     <TouchableOpacity style={styles.card} onPress={onPress}>
       <ThemedView style={styles.content}>
@@ -35,7 +40,7 @@ export default function ActivityCard({
           <Image 
             source={{ uri: imageUrl }} 
             style={styles.image}
-            resizeMode="cover"
+            contentFit="cover"
           />
         )}
         <ThemedText type="subtitle">{title}</ThemedText>

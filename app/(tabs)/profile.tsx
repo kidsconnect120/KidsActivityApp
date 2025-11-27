@@ -44,8 +44,8 @@ export default function ProfileScreen() {
       
       {/* Orphan inclusion information */}
       <ThemedView style={[styles.sectionContainer, styles.orphanHighlight]}>
-        <ThemedText type="subtitle">Community Impact ♡</ThemedText>
-        <ThemedText>
+        <ThemedText style={{color:'black'}} type="subtitle">Community Impact ♡</ThemedText>
+        <ThemedText style={{color:'black'}}> 
           By participating in our activities, you're helping build an inclusive community. 
           For every 10 families in an activity, we ensure 2-3 spots are reserved for orphans, 
           giving them opportunities to connect and participate.

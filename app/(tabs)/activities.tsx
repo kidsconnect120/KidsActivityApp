@@ -28,8 +28,8 @@ export default function ActivitiesScreen() {
       
       {/* Orphan inclusion information */}
       <ThemedView style={[styles.sectionContainer, styles.orphanHighlight]}>
-        <ThemedText type="subtitle" style={styles.sectionTitle}>Inclusive Activities ♡</ThemedText>
-        <ThemedText>
+        <ThemedText style={{color:'black'}} type="subtitle">Inclusive Activities ♡</ThemedText>
+        <ThemedText style={{color:'black'}}>
           All our activities follow an inclusive model where for every 10 participants, 
           2-3 spots are reserved specifically for orphans. This ensures that all children 
           have the opportunity to participate and build meaningful connections.

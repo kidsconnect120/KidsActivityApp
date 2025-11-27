@@ -19,20 +19,20 @@ export default function MessagesScreen() {
         <ThemedText type="subtitle">Recent Conversations</ThemedText>
         
         <ThemedView style={styles.messageCard}>
-          <ThemedText type="defaultSemiBold">Michael Chen</ThemedText>
-          <ThemedText>Thanks for organizing the playdate! The kids had a great time.</ThemedText>
+          <ThemedText style={{color:'black'}} type="defaultSemiBold">Michael Chen</ThemedText>
+          <ThemedText style={{color:'black'}}>Thanks for organizing the playdate! The kids had a great time.</ThemedText>
           <ThemedText style={styles.timestamp}>2 hours ago</ThemedText>
         </ThemedView>
         
         <ThemedView style={styles.messageCard}>
-          <ThemedText type="defaultSemiBold">Jennifer Williams</ThemedText>
-          <ThemedText>Is the art class still happening this Saturday?</ThemedText>
+          <ThemedText style={{color:'black'}} type="defaultSemiBold">Jennifer Williams</ThemedText>
+          <ThemedText style={{color:'black'}} >Is the art class still happening this Saturday?</ThemedText>
           <ThemedText style={styles.timestamp}>1 day ago</ThemedText>
         </ThemedView>
         
         <ThemedView style={styles.messageCard}>
-          <ThemedText type="defaultSemiBold">School Parents Group</ThemedText>
-          <ThemedText>New field trip announcement for next month</ThemedText>
+          <ThemedText style={{color:'black'}} type="defaultSemiBold">School Parents Group</ThemedText>
+          <ThemedText style={{color:'black'}}>New field trip announcement for next month</ThemedText>
           <ThemedText style={styles.timestamp}>3 days ago</ThemedText>
         </ThemedView>
       </ThemedView>
